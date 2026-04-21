@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.jackmielke.handsfree</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/jackmielke/dev/handsfree-menubar/.venv/bin/python3</string>
+    <string>/Users/jackmielke/dev/handsfree-menubar/app.py</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/jackmielke/dev/handsfree-menubar</string>
+
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>KeepAlive</key>
+  <dict>
+    <key>SuccessfulExit</key>
+    <false/>
+  </dict>
+
+  <key>ProcessType</key>
+  <string>Background</string>
+
+  <key>Nice</key>
+  <integer>5</integer>
+
+  <key>StandardOutPath</key>
+  <string>/tmp/handsfree-menubar.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/tmp/handsfree-menubar.err.log</string>
+</dict>
+</plist>

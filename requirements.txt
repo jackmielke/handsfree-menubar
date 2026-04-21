@@ -1,0 +1,8 @@
+rumps==0.4.0
+mediapipe==0.10.14
+opencv-python==4.10.0.84
+pyobjc-framework-AVFoundation==10.3.1
+pyobjc-framework-Cocoa==10.3.1
+pyobjc-framework-Quartz==10.3.1
+numpy<2
+pyautogui==0.9.54
